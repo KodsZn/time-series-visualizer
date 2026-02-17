@@ -1,0 +1,14 @@
+# Time Series Visualizer 📊
+
+This project is part of the freeCodeCamp Data Analysis with Python certification.
+
+## Project Description
+The project analyzes freeCodeCamp forum page views from 2016 to 2019 using:
+- Pandas
+- Matplotlib
+- Seaborn
+
+## Visualizations
+- Line Plot (Daily growth)
+- Bar Plot (Monthly averages per year)
+- Box Plots (Yearly trend & Monthly seasonality)
